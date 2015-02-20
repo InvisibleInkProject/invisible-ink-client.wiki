@@ -1,5 +1,3 @@
-# General information
-
 ## Model
 
 ### Messages
