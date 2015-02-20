@@ -1,5 +1,3 @@
-# Authentication
-
 ## Registration
 
 Registration endpoint: `http://localhost/api/v1/register/`
